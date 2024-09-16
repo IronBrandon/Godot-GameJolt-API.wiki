@@ -13,6 +13,10 @@ GameJoltAPI.Request.new("/type/", {}, ["/sub/","/types/"])
 
 ## Properties (_variables_)
 
+- **`type`**`: String`
+
+The call type, such as "/users/", "/users/auth/", "/scores/", etc.
+
 - **`parameters`**`: Dictionary`
 
 The parameters used for the call.
@@ -20,7 +24,3 @@ The parameters used for the call.
 - **`sub_types`**`: Array = []`
 
 Sub types. Only used for batch requests.
-
-- **`type`**`: String`
-
-The call type, such as "/users/", "/users/auth/", "/scores/", etc.
