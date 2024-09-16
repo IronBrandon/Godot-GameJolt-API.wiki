@@ -1,10 +1,15 @@
+> <span style="color: blue;">Inherits</span>:
+[HTTPRequest](https://docs.godotengine.org/en/4.3/classes/class_httprequest.html) <
+[Node](https://docs.godotengine.org/en/4.3/classes/class_node.html) <
+[Object](https://docs.godotengine.org/en/4.3/classes/class_object.html)
+
 A simple GameJolt API node.
 
 ## Description
 
 **Credits**: Ackens, Piotr Rojewski, Deakcor, and IrønBrandon.
 
-Also look at the GameJoltAPI.Request class.
+Also look at the [GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request-(class)) class.
 
 Any methods without a description are untested, if you find any issues please report them in the second GitHub repository below. 
 
