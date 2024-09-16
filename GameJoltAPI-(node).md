@@ -9,7 +9,7 @@ A simple GameJolt API node.
 
 **Credits**: Ackens, Piotr Rojewski, Deakcor, and IrønBrandon.
 
-Also look at the [GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request-(class)) class.
+Also, see the [GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request) class.
 
 Any methods without a description are untested, if you find any issues please report them in the second GitHub repository below. 
 
