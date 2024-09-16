@@ -5,8 +5,8 @@ This plugin is still in early development, so please only integrate it if you tr
 
 ## Page Index
 
-[GameJoltAPI](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI-(node)) Node\
-[GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request-(class)) Class
+[GameJoltAPI](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI) Node\
+[GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request) Class
 
 ## Credits
 
