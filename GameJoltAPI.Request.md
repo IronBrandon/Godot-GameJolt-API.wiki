@@ -1,3 +1,5 @@
+**Plugin Version**: `0.1`
+
 > <span style="color: blue;">Inherits</span>:
 [RefCounted](https://docs.godotengine.org/en/4.3/classes/class_refcounted.html) <
 [Object](https://docs.godotengine.org/en/4.3/classes/class_object.html)
