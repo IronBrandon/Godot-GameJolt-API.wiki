@@ -1,3 +1,5 @@
+**Plugin Version**: `0.1`
+
 > <span style="color: blue;">Inherits</span>:
 [HTTPRequest](https://docs.godotengine.org/en/4.3/classes/class_httprequest.html) <
 [Node](https://docs.godotengine.org/en/4.3/classes/class_node.html) <
@@ -9,12 +11,15 @@ A simple GameJolt API node.
 
 **Credits**: Ackens, Piotr Rojewski, Deakcor, and IrønBrandon.
 
-Also, see the [GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request) class.
+Any methods without a description are untested, if you find any issues please report them in the GitHub repository.
 
-Any methods without a description are untested, if you find any issues please report them in the second GitHub repository below. 
+[Official Game API Docs](https://gamejolt.com/game-api/doc)
 
-[Godot 3 GameJolt plugin](https://github.com/ackens/-godot-gj-api) by Ackens.\
-[Godot 4 GameJolt plugin](https://github.com/IronBrandon/Godot-GameJolt-API) by IrønBrandon.
+## Online Tutorials
+
+- [Authenticating Users](https://github.com/IronBrandon/Godot-GameJolt-API#authenticating-users)
+- [Unlocking Trophies](https://github.com/IronBrandon/Godot-GameJolt-API#unlocking-tophies)
+- [Fetching Any Data](https://github.com/IronBrandon/Godot-GameJolt-API#fetching-any-data)
 
 ## Properties (_variables_)
 
