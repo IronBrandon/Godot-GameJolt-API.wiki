@@ -76,7 +76,7 @@ Returns the user token cache.
 
 Fetches the current time.
 
-- *`batch_request(requests: Array[Request], parallel: bool = true, break_on_error: bool = false) -> void`
+- `batch_request(requests: Array[Request], parallel: bool = true, break_on_error: bool = false) -> void`
 
 Calls a batch of **Request**s.
 
