@@ -90,7 +90,7 @@ When debugging, you can add this to the URL:  `?gjapi_username=<yourusername>&gj
 Request type is "/users/auth/"
 
 
-- *`user_auth(username: String, token: String) -> void`
+- `user_auth(username: String, token: String) -> void`
 
 Attempts to authenticate a user with the given `username` and `token`.
 
@@ -143,7 +143,7 @@ Request type is "/sessions/check/"
 
 ### SCORES
 
-- *`scores_fetch(global=false, guest: String = "", limit = null, table_id = null, better_than = null, worse_than = null) -> void`
+- `scores_fetch(global=false, guest: String = "", limit = null, table_id = null, better_than = null, worse_than = null) -> void`
 
 Fetches a list of scores for cached user, a `guest` or on `global`.\
 Leave `guest` empty if you want global or cached user.
@@ -182,7 +182,7 @@ If you want only achieved or unachieved trophies, pass `achieved` as 'true' or '
 Request type is "/trophies/"
 
 
-- *`trophy_add_achieved(trophy_id) -> void`
+- `trophy_add_achieved(trophy_id) -> void`
 
 Unlocks the trophy with id `trophy_id` for the authenticated user. _User must be authenticated_
 
