@@ -1,4 +1,4 @@
-**Plugin Version**: `0.1`
+**Plugin Versions**: `1.0`, `0.1`
 
 > <span style="color: blue;">Inherits</span>:
 [RefCounted](https://docs.godotengine.org/en/4.3/classes/class_refcounted.html) <
@@ -8,8 +8,8 @@ The class that handles all data for API calls.
 
 ## Description
 
-To create a new **GamejoltAPI.Request**, type:
-```
+To create a new **GamejoltAPI.Request** type
+```gdscript
 GameJoltAPI.Request.new("/type/", {}, ["/sub/","/types/"])
 ```
 
