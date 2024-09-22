@@ -1,4 +1,4 @@
-**Plugin Version**: `0.1`
+**Plugin Version**: `1.0`
 
 > <span style="color: blue;">Inherits</span>:
 [HTTPRequest](https://docs.godotengine.org/en/4.3/classes/class_httprequest.html) <
@@ -167,7 +167,7 @@ Request type is "/sessions/check/"
 
 ### SCORES
 
-- `scores_fetch(global=false, guest: String = "", limit = null, table_id = null, better_than = null, worse_than = null) -> void`
+- `scores_fetch(global = false, guest: String = "", limit: int = 10, table_id = null, better_than = null, worse_than = null) -> void`
 
 Fetches an **Array** of scores for the cached user, a `guest` or `global`ly.\
 Leave `guest` empty if you want global or cached user.
@@ -211,14 +211,14 @@ If you want only achieved or unachieved trophies, pass `achieved` as 'true' or '
 Request type is "/trophies/"
 
 
-- `trophy_add_achieved(trophy_id) -> void`
+- `trophy_add_achieved(trophy_id: int) -> void`
 
 Unlocks the trophy with id `trophy_id` for the authenticated user. (_User must be authenticated_)
 
 Request type is "/trophies/add-achieved/"
 
 
-- `trophy_remove_achieved(trophy_id) -> void`
+- `trophy_remove_achieved(trophy_id: int) -> void`
 
 Removes the trophy with id `trophy_id` from the authenticated user. (_User must be authenticated_)\
 **NOTE**: Only for debugging.
@@ -228,4 +228,36 @@ Request type is "/trophies/remove-achieved/"
 
 ### DATA STORE
 
-. . .
+- *`data_fetch(key: String, global: bool = true) -> void`
+
+Fetches data from the key of the user or of global.
+
+Request type is "/data-store/".
+
+- *`data_set(key: String, data: String, global: bool = true) -> void`
+
+Stores data in the cloud of the user or of global.\
+If `global` is true, this is a global key. If false, it will use the cached user.
+
+Request type is "/data-store/set/"
+
+- *`data_update(key: String, operation: String, value: Variant, global: bool = true) -> void`
+
+Updates data in the `key` of the user or of global using an operation.\
+`operation` can be "append", "prepend", "divide", "multiply", "add", or "subtract".\
+For example: `data_update("login_count", "add", 1, false)` will increase the cached user's "login_count" key by 1.
+
+Request type is "/data-store/update/"
+
+- *`data_remove(key: String, global: bool = true) -> void`
+
+Removes the `key` of the user or of global.
+
+Request type is "/data-store/remove/"
+
+- *`data_fetch_keys(pattern = null, global: bool = true) -> void`
+
+Fetches all the keys of either a user's or the global's cloud.\
+Setting the pattern will only fetch keys with applicable key names.
+
+Request type is "/data-store/get-keys/"
