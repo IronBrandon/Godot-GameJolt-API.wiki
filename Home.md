@@ -1,9 +1,8 @@
 # Welcome to the **Godot-GameJolt-API** wiki!
 
-**Plugin Version**: `0.1`
+**Plugin Version**: `1.0`
 
-Any methods without a description are untested, if you find any issues please report them.\
-This plugin is still in early development, so please only integrate it if you trust my code enough to not accidentally break your project.
+This plugin is still being worked on, so please report any issues.
 
 ## Page Index
 
