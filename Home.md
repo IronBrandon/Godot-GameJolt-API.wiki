@@ -1,20 +1,13 @@
-# Welcome to the **Godot-GameJolt-API** wiki!
+Latest Plugin Release: `1.2`
 
-**Plugin Version**: `1.0`
-
-This plugin is still being worked on, so please report any issues.
-
-## Page Index
-
-[GameJoltAPI](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI) Node\
-[GameJoltAPI.Request](https://github.com/IronBrandon/Godot-GameJolt-API/wiki/GameJoltAPI.Request) Class
+Compatible Godot Releases: `Godot Engine v4.1.0-4.6.2`
 
 ## Credits
 
-**Ackens**: Original -godot-gj-api developer
+IrønBrandon: Lead developer on Godot GameJolt API
 
-**Piotr Rojewski**: Previous -godot-gj-api developer
+Deakcor: Previous -godot-gj-api developer
 
-**Deakcor**: Previous -godot-gj-api developer
+Piotr Rojewski: Previous -godot-gj-api developer
 
-**IrønBrandon**: Refactor to Godot 4(_.3_)+
+Ackens: Original -godot-gj-api developer
