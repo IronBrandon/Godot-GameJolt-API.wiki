@@ -1,22 +1,12 @@
-**Plugin Version**: `1.0`
+**Plugin Version**: `1.2`
 
 > <span style="color: blue;">Inherits</span>:
-[HTTPRequest](https://docs.godotengine.org/en/4.3/classes/class_httprequest.html) <
-[Node](https://docs.godotengine.org/en/4.3/classes/class_node.html) <
-[Object](https://docs.godotengine.org/en/4.3/classes/class_object.html)
+[HTTPRequest](https://docs.godotengine.org/en/stable/classes/class_httprequest.html) <
+[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) <
+[Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
 ## Description
 
 A simple GameJolt API node.
-
-[Official Game API Docs](https://gamejolt.com/game-api/doc)
-
-**Credits**: Ackens, Piotr Rojewski, Deakcor, and IrønBrandon.
-
-## Online Tutorials
-
-- [Authenticating Users](https://github.com/IronBrandon/Godot-GameJolt-API#authenticating-users)
-- [Unlocking Trophies](https://github.com/IronBrandon/Godot-GameJolt-API#unlocking-tophies)
-- [Fetching Any Data](https://github.com/IronBrandon/Godot-GameJolt-API#fetching-any-data)
 
 ## Properties (_variables_)
 
@@ -30,19 +20,18 @@ Your game's private key.
 
 Your game's ID. This is public, just look at your game's URL and copy the numbers.
 
-- **`data_path`**`: String` (file export)
+- **`data_path`**`: String` (file)
 
 Optional path to a JSON file containing your game's private_key and game_id. Format:
+
 ```json
-{
-    "private_key":"<gamekey>",
-    "game_id":"<gameid>"
-}
+{"private_key":"<gamekey>","game_id":"<gameid>"}
 ```
+
 Useful for open-source games, just add the file to your '.gitignore'.
 
-If you want to make it extra secure, you can also add a [param "trophies"] key with either an Array of trophy IDs.\
-Look at `detected_trophies` for more info.
+If you want to make it extra secure, you can also add a `"trophy_ids"` key with either an Array of trophy IDs.\
+Look at `trophy_ids` for more info.
 
 - **`auto_batch`**`: bool = true`
 
@@ -61,15 +50,16 @@ Outputs detailed text. Should turn this off in release builds.
 
 - **`trophy_ids`**`: PackedInt32Array`
 
-Contains trophies loaded from `data_path`.
+Contains trophy ids loaded from `data_path`.\
+Put the below data inside your 'gamejolt.json'.
 
 - **`queue`**`: Array[Request]`
 
-The current queue of **Request**s.
+The current queue of [Request](../GameJoltAPI.Request)s.
 
 - **`current_request`**`: Request`
 
-The currently active GameJolt request.
+The currently active [Request](../GameJoltAPI.Request).
   
 ## Methods (_functions_)
 
@@ -99,7 +89,7 @@ Request type is "/time/"
 
 - `batch_request(requests: Array[Request], parallel: bool = true, break_on_error: bool = false) -> void`
 
-Sends multiple **Request**s as a batch request.\
+Sends multiple [Request](../GameJoltAPI.Request)s as a batch request.\
 If `parallel` is true, all sub requests will be handled all at once instead of one at a time.
 If all the requests are fetches and won't change anything, this should be true.
 
