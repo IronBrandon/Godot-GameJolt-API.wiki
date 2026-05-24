@@ -1,13 +1,15 @@
-# Table of Contents
+## Table of Contents
 
-[Home](Home)
+* [Home](Home)
 
-## Tutorials
+### Tutorials
 
-[Introduction](Introduction)
-[Authenticating Users](Authenticating-Users)
+* [Introduction](Introduction)
+* [Authenticating Users](Authenticating-Users)
+* [Unlocking Trophies](Unlocking-Trophies)
+* [Fetching Data](Fetching-Data)
 
-## Classes
+### Classes
 
-[GameJoltAPI](GameJoltAPI)
-[GameJoltAPI.Request](GameJoltAPI.Request)
+* [GameJoltAPI](GameJoltAPI)
+* [GameJoltAPI.Request](GameJoltAPI.Request)
