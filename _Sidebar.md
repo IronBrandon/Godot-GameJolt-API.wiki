@@ -1,13 +1,13 @@
 # Table of Contents
 
-* [Home](Home)
+[Home](Home)
 
 ## Tutorials
 
-* [Introduction](Introduction)
-* [Authenticating Users](Authenticating-Users)
+[Introduction](Introduction)
+[Authenticating Users](Authenticating-Users)
 
 ## Classes
 
-* [GameJoltAPI](GameJoltAPI)
-* [GameJoltAPI.Request](GameJoltAPI.Request)
+[GameJoltAPI](GameJoltAPI)
+[GameJoltAPI.Request](GameJoltAPI.Request)
